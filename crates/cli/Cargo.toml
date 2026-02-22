@@ -1,0 +1,37 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "GatomIA CLI Interface"
+license.workspace = true
+
+[[bin]]
+name = "mia"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true
+env_logger.workspace = true
+gatomia-core.workspace = true
+gatomia-analyzer = { version = "0.1.0", path = "../analyzer" }
+gatomia-llm = { version = "0.1.0", path = "../llm" }
+gatomia-git = { version = "0.1.0", path = "../git" }
+serde_json.workspace = true
+serde = { workspace = true, features = ["derive"] }
+walkdir = "2.5"
+tempfile = "3.12"
+indicatif.workspace = true
+chrono.workspace = true
+keyring = { version = "3.6.3", features = [
+    "apple-native",
+    "windows-native",
+    "sync-secret-service",
+] }
+colored = "3.1.1"
+tracing = "0.1.44"
+reqwest.workspace = true

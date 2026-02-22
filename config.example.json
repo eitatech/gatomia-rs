@@ -1,13 +1,13 @@
 {
     "repo_path": ".",
-    "output_dir": "output/temp",
-    "dependency_graph_dir": "output/temp/dependency_graphs",
-    "docs_dir": "output/docs",
+    "output_dir": "target/temp",
+    "dependency_graph_dir": "target/temp/dependency_graphs",
+    "docs_dir": "target/docs",
     "max_depth": 2,
     "llm_base_url": "https://api.openai.com/v1",
-    "main_model": "gpt-4o",
-    "cluster_model": "gpt-4o",
-    "fallback_model": "gpt-4o-mini",
+    "main_model": "gpt-5.3-codex",
+    "cluster_model": "gpt-5.3-codex",
+    "fallback_model": "claude-sonnet-4.5",
     "llm_api_key": "YOUR_OPENAI_API_KEY",
     "llm_provider": "copilot",
     "copilot_token": "YOUR_GITHUB_COPILOT_TOKEN",
@@ -17,4 +17,4 @@
     "max_token_per_leaf_module": 16000,
     "include_reasoning": false,
     "agent_instructions": {}
-}
+}c

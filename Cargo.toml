@@ -28,7 +28,7 @@ copilot-sdk = { git = "https://github.com/copilot-community-sdk/copilot-sdk-rust
 futures = "0.3"
 
 # Internal workspace crates
-gt-core = { path = "crates/gt-core" }
-gt-analyzer = { path = "crates/gt-analyzer" }
-gt-llm = { path = "crates/gt-llm" }
-gt-git = { path = "crates/gt-git" }
+gatomia-core = { path = "crates/core" }
+gatomia-analyzer = { path = "crates/analyzer" }
+gatomia-llm = { path = "crates/llm" }
+gatomia-git = { path = "crates/git" }

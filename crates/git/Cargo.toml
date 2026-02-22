@@ -1,0 +1,14 @@
+[package]
+name = "gatomia-git"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "GatomIA Git Interface"
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+gatomia-core.workspace = true
+git2 = "0.19"
+chrono = "0.4.38"
