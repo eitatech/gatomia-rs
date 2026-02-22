@@ -1,0 +1,27 @@
+Here is the module tree of a repository:
+
+<MODULE_TREE>
+{{ module_tree }}
+</MODULE_TREE>
+
+Here is list of all potential core components of the module {{ module_name }} (It's normal that some components are not essential to the module):
+<POTENTIAL_CORE_COMPONENTS>
+{{ potential_core_components }}
+</POTENTIAL_CORE_COMPONENTS>
+
+Please group the components into groups such that each group is a set of components that are closely related to each other and together they form a smaller module. DO NOT include components that are not essential to the module.
+
+Firstly reason based on given context and then group them and return the result in the following format:
+<GROUPED_COMPONENTS>
+{
+    "module_name_1": {
+        "path": <path_to_the_module_1>, # the path to the module can be file or directory
+        "components": [
+            <component_name_1>,
+            <component_name_2>,
+            ...
+        ]
+    },
+    ...
+}
+</GROUPED_COMPONENTS>

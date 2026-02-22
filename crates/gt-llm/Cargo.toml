@@ -1,0 +1,31 @@
+[package]
+name = "gt-llm"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "GatomIA LLM Services"
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+reqwest = { workspace = true, features = ["json", "rustls-tls"] }
+tokio = { workspace = true, features = ["full"] }
+gt-core = { version = "0.1.0", path = "../gt-core" }
+minijinja = "2.16.0"
+async-trait = "0.1.89"
+tiktoken-rs = "0.9.1"
+llm-sdk-rs.workspace = true
+copilot-sdk.workspace = true
+futures.workspace = true
+log.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full"] }
+which = "7.0"
+tempfile = "3.16"
+gt-analyzer = { version = "0.1.0", path = "../gt-analyzer" }
+copilot-sdk.workspace = true
+serde_json.workspace = true

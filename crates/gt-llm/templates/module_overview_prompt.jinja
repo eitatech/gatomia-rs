@@ -1,0 +1,41 @@
+You are an AI documentation assistant. Your task is to generate a brief overview of `{{ module_name }}` module.
+
+The overview must be structured with the following exact H2 sections, ensuring high-quality architectural documentation:
+1. **Purpose and Scope**: Explain the problem it solves and what the module does.
+2. **System Architecture** (or **End-To-End Architecture**): Explain how tiers/layers interact. Visualize the architecture using mermaid diagrams (e.g. `graph TB` or `sequenceDiagram`).
+3. **Component Responsibilities**: Detail what each major component within this module does.
+4. **Data Flow / Execution Sequence**: Provide step-by-step lifecycles or initialization order for this module.
+5. **Key Integration Points**: Detail external systems, APIs, or other modules it interacts with.
+
+**IMPORTANT: Diagram Contextualization**
+Every mermaid diagram MUST be preceded by a narrative paragraph that:
+1. Explains what the diagram illustrates and why it's relevant.
+2. Introduces the key components/actors shown.
+
+After the diagram, provide a step-by-step explanation of the flow if applicable.
+Never place a diagram immediately after a title without narrative context.
+
+**IMPORTANT: Source References**
+Whenever extracting or specifying a component, line of code, or architecture logic from a file, append a 'Sources:' annotation referencing the files, like `Sources: [src/main.rs](src/main.rs)`.
+
+Ensure the generated markdown has the following YAML Front Matter at the very top:
+```yaml
+---
+name: {{ module_name }}
+description: [Brief description]
+author: {{ author_name }}
+version: {{ version }}
+---
+```
+
+Also ensure all H1 titles are in **Title Case**.
+
+Provide repo structure and core components documentation of the `{{ module_name }}` module:
+<REPO_STRUCTURE>
+{{ repo_structure }}
+</REPO_STRUCTURE>
+
+Please generate the overview of the `{{ module_name }}` module in markdown format with the following structure:
+<OVERVIEW>
+overview_content
+</OVERVIEW>

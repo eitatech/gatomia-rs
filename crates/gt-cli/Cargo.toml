@@ -1,0 +1,28 @@
+[package]
+name = "gt-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+description = "GatomIA CLI Interface"
+license.workspace = true
+
+[[bin]]
+name = "mia"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+log.workspace = true
+env_logger.workspace = true
+gt-core.workspace = true
+gt-analyzer = { version = "0.1.0", path = "../gt-analyzer" }
+gt-llm.workspace = true
+gt-git.workspace = true
+serde_json.workspace = true
+walkdir = "2.5"
+tempfile = "3.12"
+indicatif.workspace = true
+chrono.workspace = true
